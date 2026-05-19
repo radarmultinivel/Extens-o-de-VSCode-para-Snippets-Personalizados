@@ -1,0 +1,56 @@
+{
+  "name": "custom-snippets-team",
+  "displayName": "Custom Snippets - Team Sharing",
+  "description": "Gerencie, organize e compartilhe snippets de código personalizados com sua equipe.",
+  "version": "1.0.0",
+  "publisher": "L. A. Leandro",
+  "author": "L. A. Leandro <l.a.leandro@email.com>",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets",
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "customSnippets.saveSnippet",
+        "title": "Custom Snippets: Salvar Seleção como Snippet"
+      },
+      {
+        "command": "customSnippets.listSnippets",
+        "title": "Custom Snippets: Listar Snippets Salvos"
+      },
+      {
+        "command": "customSnippets.deleteSnippet",
+        "title": "Custom Snippets: Deletar Snippet"
+      },
+      {
+        "command": "customSnippets.exportSnippets",
+        "title": "Custom Snippets: Exportar Snippets para JSON"
+      },
+      {
+        "command": "customSnippets.importSnippets",
+        "title": "Custom Snippets: Importar Snippets de JSON"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^2.3.8",
+    "mocha": "^10.2.0",
+    "typescript": "^5.3.0"
+  }
+}
